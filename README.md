@@ -13,6 +13,24 @@ Herramienta en **Python** diseñada para agilizar la gestión, asignación y seg
 1. Clona el repositorio y entra a la carpeta:
 
    ```bash
-   git clone [https://github.com/kurcof/staff-ticket-helper.git](https://github.com/kurcof/staff-ticket-helper.git)
+   git clone https://github.com/kurcof/staff-ticket-helper.git
    cd staff-ticket-helper
    ```
+2. Instala dependencias:
+
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+3. Configura las variables de entorno en un archivo `.env` (si aplica):
+   
+   ```bash
+   DISCORD_TOKEN=tu_token_de_discord_aqui
+   ```
+
+4. Ejecuta el script desde la terminal:
+
+   ```bash
+   python ticket_helper.py
+   ```
+
